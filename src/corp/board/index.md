@@ -46,18 +46,28 @@ lang: ja
 </blockquote>
 
 ### 業務執行理事
+
 #### 秋葉　沙都季 （ゐてるま / viterum）
 
 ![viterum](/assets/img/viterum-outline.svg)
 
-共同設立者。ITエンジニア。分析哲学や低レイヤプログラミングなどに興味がある。Honorable Mention at JOL &apos;19.
+共同設立者。ソフトウェアエンジニア。分析哲学、プログラミング言語、低レイヤプログラミング、分散システムなどに関心がある。
+
+個人では、特定の管理主体に依存しない拡張可能なE2E暗号化P2P通信基盤の設計や、WebAssemblyをVRChatのUdon Assemblyへ変換する処理系 ([wasdon-zig](https://github.com/anosatsuk124/wasdon-zig)) の開発を行っている。
+
+本業は自動運転分野でソフトウェアエンジニアをしている。
+コンピュータビジョン、コンピュータグラフィックス、制御理論に関わる開発に従事。
+
+Honorable Mention at JOL &apos;19.
 
 - [GitHub](https://github.com/anosatsuk124)
 - [Twitter @viterum_24](https://x.com/viterum_24)
 
 <blockquote>
-    <p>参照透過的で副作用のない人生。周囲の人生に影響を受けず(与えず)、出生という引数に死という式評価のみをもたらす人生。</p>
-    <p>——ゐてるま (2021) on Twitter</p>
+    <p>選ぶことのできない自然のなかで、私たちは、私たち自身をも束縛する自然をつくることができる。</p>
+    <p>誰もがその自由を手にする日が来るのなら、あなたのつくる世界で遊び、あなたの世界とその美を見出し、知りたい。</p>
+    <p>限りある生で、**この**世界(あるかも分からない)よりも、あなたがたのすべての世界から愛と知を探していたい</p>
+    <p>——Satsuki Akiba (2026)</p>
 </blockquote>
 
 #### 大橋　モモ （ねこはか）
