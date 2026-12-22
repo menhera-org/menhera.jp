@@ -32,6 +32,8 @@ eye_catch_image: /assets/img/288dpi-integrated.png
 
 本機構は非営利徹底型の一般社団法人で，これらの事業を通して教育研究に貢献します。また本機構では，教育研究用のネットワークインフラストラクチャを運営しています。
 
+本機構は，電気通信事業法に基づく[届出電気通信事業者 (届出番号: A-08-24929)](/corp/releases/20261222-telecom/)です。
+
 ---
 
 <a class="banner-button" href="/philosophy/">私たちの理念</a> |

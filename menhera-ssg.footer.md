@@ -15,6 +15,8 @@ Menhera®、Menhera.org、「Menhera M」ロゴは一般社団法人生活情報
 
 非営利型一般社団法人 (非営利徹底型) (公益法人等)
 
+届出電気通信事業者 (届出番号: [A-08-24929](/corp/releases/20261222-telecom/))
+
 IPアドレス管理指定事業者 (略称: MENHERA) ([JPNIC](https://www.nic.ad.jp/ja/ip/member/cidr-block-list.txt))
 
 D-U-N-S® Number: 739529630

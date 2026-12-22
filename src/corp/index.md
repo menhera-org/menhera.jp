@@ -38,6 +38,8 @@ Tanukipedia に<a href="https://tanuki.iml.menhera.org/wiki/%E7%94%9F%E6%B4%BB%E
 <dd>7050005013201</dd>
 <dt>D-U-N-S® Number</dt>
 <dd>739529630</dd>
+<dt>電気通信事業法上の区分</dt>
+<dd>届出電気通信事業者 (届出番号: <a href="/corp/releases/20261222-telecom/">A-08-24929</a>)</dd>
 <dt>代表者</dt>
 <dd>森　祐佳 (代表理事)</dd>
 <dt>設立</dt>
