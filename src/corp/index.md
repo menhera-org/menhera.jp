@@ -74,8 +74,8 @@ Tanukipedia に<a href="https://tanuki.iml.menhera.org/wiki/%E7%94%9F%E6%B4%BB%E
 <dt>代表電話番号</dt>
 <dd>029-828-4147</dd>
 <dt>主要な取引(契約)先、仕入れ先</dt>
-<dd><a href="https://www.nic.ad.jp/ja/">一般社団法人日本ネットワークインフォメーションセンター</a> (インターネット番号資源の割り当て)</dd>
-<dd><a href="https://jprs.co.jp/">株式会社日本レジストリサービス</a> (.JP ドメイン名の申請、割り当て)</dd>
+<dd><a href="https://www.nic.ad.jp/ja/">一般社団法人日本ネットワークインフォメーションセンター（JPNIC）</a> (インターネット番号資源の割り当て)</dd>
+<dd><a href="https://jprs.co.jp/">株式会社日本レジストリサービス（JPRS）</a> (.JP ドメイン名の申請、割り当て)</dd>
 <dd><a href="https://www.homenoc.ad.jp/">一般社団法人Ｈｏｍｅ　ＮＯＣ　Ｏｐｅｒａｔｏｒｓ’　Ｇｒｏｕｐ</a> (上流ネットワークの提供)</dd>
 <dd><a href="https://www.telhi.co.jp/">輝日株式会社</a> (上流ネットワークの提供)</dd>
 <dd><a href="https://www.ntt-east.co.jp/">NTT東日本株式会社</a> (アクセス回線の提供)</dd>
@@ -84,6 +84,8 @@ Tanukipedia に<a href="https://tanuki.iml.menhera.org/wiki/%E7%94%9F%E6%B4%BB%E
 <dd>公益法人会計基準 (当法人では，任意でキャッシュ・フロー計算書および財産目録も作成しています)</dd>
 <dt>決算月</dt>
 <dd>12月 (会計年度：1月–12月)</dd>
+<dt>加盟、認可等</dt>
+<dd>届出電気通信事業者（届出番号：A-08-24929）、IPアドレス管理指定事業者（JPNIC）、[NLNOG RING](https://map.ring.nlnog.net/?node=1325)加盟事業者</dd>
 </dl>
 
 ## 事業目的
